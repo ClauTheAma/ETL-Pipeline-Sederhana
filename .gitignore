@@ -1,0 +1,5 @@
+google-sheets-api.json
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
